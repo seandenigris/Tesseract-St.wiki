@@ -1,0 +1,1 @@
+- [User pattern syntax](https://github.com/tesseract-ocr/tesseract/blob/442b5b731a3ec49dc143dc6533667b8cb62ee9a0/dict/trie.h#L192)
